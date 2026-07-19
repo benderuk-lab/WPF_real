@@ -1,0 +1,15 @@
+﻿<Window x:Class="WPF_real.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPF_real"
+        mc:Ignorable="d"
+        Title="Introduction to WPF" Height="450" Width="800" FontSize="32">
+    <Grid>
+        <!--<Button x:Name="btnStart" Content="Start" HorizontalAlignment="Left" Margin="252,161,0,0" VerticalAlignment="Top" Width="256" Height="64" FontSize="32" Click="btnStart_Click"/>-->
+
+        <Button Click="btnStart_Click">Кнопка</Button>
+        
+    </Grid>
+</Window>
